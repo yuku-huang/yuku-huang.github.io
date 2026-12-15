@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
 <title>yuku's blog — 人類區 × AI Wiki</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
+  :root{color-scheme:light only}
   body{font-family:"Noto Sans TC",system-ui,sans-serif;background:#2340c8;color:#fff;min-height:100vh}
   .wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
   header{display:flex;align-items:center;gap:14px;padding:12px 0 20px}
@@ -19,24 +21,26 @@
   .badge{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border:2px solid #101a4a}
   .badge.human{background:#ffd84a}
   .zone-img{width:100%;height:220px;object-fit:contain;object-position:center;border:3px solid #101a4a;margin-bottom:14px;image-rendering:pixelated;background:#2340c8}
-  .badge.ai{background:#ff6b5b;color:#fff}
+  .badge.ai{background:#d1402f;color:#fff}
   .zone h2{font-size:22px;margin:10px 0 6px}
   .zone p{font-size:14px;line-height:1.6;color:#333d75}
   .zone ul{list-style:none;margin-top:14px}
   .zone li{padding:10px 0;border-top:2px dashed #c9d2ff;font-size:15px}
   .zone li a{color:#2340c8;text-decoration:none;font-weight:600}
   .tag{font-size:11px;background:#2340c8;color:#fff;padding:1px 6px;margin-left:6px;vertical-align:2px}
-  .tag.ghost{background:#ff6b5b}
+  .tag.ghost{background:#d1402f}
   .enter{display:block;text-align:center;margin-top:16px;background:#2340c8;color:#fff;font-weight:700;padding:12px;text-decoration:none;border:3px solid #101a4a}
-  .zone.ai .enter{background:#ff6b5b}
+  .zone.ai .enter{background:#d1402f}
   .demo{margin-top:24px;background:#162b8f;border:4px solid #ffd84a;padding:18px}
   .demo h3{color:#ffd84a;font-size:16px;margin-bottom:10px}
   .demo p{line-height:1.9;font-size:15px}
   #about p{color:#16215e}
   #about b{color:#16215e}
+  #about .ai-mark{color:#d1402f}
+  #about a{color:#2340c8}
   .demo a{color:#ffd84a}
-  .ai-mark{font-size:10px;font-weight:700;color:#ff6b5b;margin-left:2px;vertical-align:super;letter-spacing:.5px;white-space:nowrap}
-  footer{margin-top:28px;font-size:13px;color:#b9c4ff;line-height:1.7}
+  .ai-mark{font-size:10px;font-weight:700;color:#ff8a7a;margin-left:2px;vertical-align:super;letter-spacing:.5px;white-space:nowrap}
+  footer{margin-top:28px;font-size:13px;color:#d3daff;line-height:1.7}
 
 
 /*mobile-fix-20261215*/
