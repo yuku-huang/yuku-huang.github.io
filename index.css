@@ -30,3 +30,4 @@ body.zones-open .page>#quartz-body .sidebar.left .zoned-nav{display:block!import
 body.zones-open .zoned-nav summary{white-space:nowrap}
 body.zones-open .zoned-nav a{white-space:normal;overflow-wrap:anywhere}
 }
+mark{background:linear-gradient(transparent 62%,#ff8a1e 62%,#ff8a1e 88%,transparent 88%);color:inherit;padding:0 2px}:root[saved-theme=dark] mark{background:linear-gradient(transparent 55%,#bf360c 55%,#bf360c 94%,transparent 94%);color:#fff}
