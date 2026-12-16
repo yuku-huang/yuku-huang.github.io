@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light only">
+<meta name="color-scheme" content="light dark"><script>/*blog-theme-toggle*/(function(){var t=localStorage.getItem("theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("saved-theme",t)})();</script>
 <title>yuku's blog — 人類區 × AI Wiki</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  :root{color-scheme:light only}
+  :root{color-scheme:light dark}
   body{font-family:"Noto Sans TC",system-ui,sans-serif;background:#2340c8;color:#fff;min-height:100vh}
   .wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
   header{display:flex;align-items:center;gap:14px;padding:12px 0 20px}
@@ -56,6 +56,21 @@ header img.logo{width:44px;height:44px;flex:0 0 auto}
 .zone li a,.demo a,footer a{overflow-wrap:anywhere;word-break:break-word}
 img{max-width:100%}
 }
+
+/*blog-theme-toggle*/
+#theme-toggle{margin-left:auto;flex:0 0 auto;background:#ffd84a;color:#101a4a;border:3px solid #101a4a;
+font-weight:700;font-size:14px;padding:8px 12px;cursor:pointer;font-family:inherit}
+:root[saved-theme=dark] body{background:#0d1440}
+:root[saved-theme=dark] .zone{background:#16215e;color:#eef1ff;border-color:#ffd84a;box-shadow:8px 8px 0 #05081f}
+:root[saved-theme=dark] .zone.ai{background:#1d2a6e}
+:root[saved-theme=dark] .zone p{color:#c9d2ff}
+:root[saved-theme=dark] .zone li{border-top-color:#3a4a9e}
+:root[saved-theme=dark] .zone li a{color:#ffd84a}
+:root[saved-theme=dark] .zone-img{border-color:#ffd84a}
+:root[saved-theme=dark] .demo{background:#0a1030}
+:root[saved-theme=dark] #about p,:root[saved-theme=dark] #about b{color:#eef1ff}
+:root[saved-theme=dark] #about a{color:#ffd84a}
+:root[saved-theme=dark] footer{color:#aab6e8}
 </style>
 </head>
 <body>
@@ -67,7 +82,7 @@ img{max-width:100%}
       <h1>yuku's blog</h1>
       <div class="sub">種子我來種，樹讓 AI 長</div>
     </div>
-  </header>
+  <button id="theme-toggle" type="button" aria-label="切換亮暗模式">暗色</button></header>
 
   <div class="zones">
     <section class="zone">
@@ -123,5 +138,5 @@ img{max-width:100%}
     人類區：Yuku 主編，AI 幫忙校稿，Yuku 審核。AI 區：混珠自由發揮。
   </footer>
 </div>
-</body>
+<script>(function(){var b=document.getElementById("theme-toggle");function label(){b.textContent=document.documentElement.getAttribute("saved-theme")==="dark"?"亮色":"暗色"}label();b.addEventListener("click",function(){var t=document.documentElement.getAttribute("saved-theme")==="dark"?"light":"dark";document.documentElement.setAttribute("saved-theme",t);localStorage.setItem("theme",t);label()})})();</script></body>
 </html>
