@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一人公司藍圖｜AI 團隊分工與派工方法（通用版）</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#fff8ec;color:#222;line-height:1.6}
+main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:2.4rem;line-height:1.25;margin:.2em 0}h2{font-size:1.7rem;margin:2em 0 .6em;border-left:8px solid #f59e0b;padding-left:.5em}
+.lead{font-size:1.2rem;color:#444}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:2px solid #f3d9a4;border-radius:18px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.card h3{font-size:1.35rem;margin:.1em 0 .4em}.tag{display:inline-block;background:#f59e0b;color:#fff;border-radius:999px;padding:2px 12px;font-size:.9rem;font-weight:700}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:1.15rem;font-weight:700}
+.step{background:#222;color:#fff;border-radius:14px;padding:12px 18px}.arrow{color:#f59e0b;font-size:1.5rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid #f3d9a4;vertical-align:top}th{background:#fef3c7;font-size:1.05rem}
+.note{background:#fef3c7;border-radius:14px;padding:16px 20px}
+footer{margin-top:48px;color:#666;font-size:.95rem}
+@media(max-width:640px){h1{font-size:1.9rem}table{font-size:.95rem}th,td{padding:10px}}
+</style></head><body><main>
+<span class="tag">公開版 · 架構與方法</span>
+<h1>一人公司藍圖（通用版）</h1>
+<p class="lead">一個人加一群 AI 員工，怎麼分工、派工、驗收。來意很簡單：讓生活維持良好維運，人只做決定，秘書協調，員工生產。</p>
+
+<h2>誰做什麼</h2>
+<div class="grid">
+<div class="card"><h3>執行長（人類）</h3><p>價值判斷與最後決定。紅燈事項（花錢、對外發布、正式部署、不可逆操作）由他拍板，專案驗收後才結案。</p></div>
+<div class="card"><h3>秘書／PM Agent</h3><p>規劃、派工、追進度、獨立核證據驗收。對外寄信以自己名義並副本執行長，不讓執行長當傳話筒。</p></div>
+<div class="card"><h3>實習生 Agent</h3><p>生活入口，同時是秘書底下的實習生：接低風險副任務，權限跟著證據逐步長大，目標是能獨立做事。</p></div>
+<div class="card"><h3>工程型 Agent</h3><p>不同位置的工程型 Agent（如 Codex、Claude Code 這類）分工生產與審查；受限 worker 只做被派的階段工作，交 diff、跑測試、據實回報缺口。</p></div>
+<div class="card"><h3>子代理（單一任務）</h3><p>秘書派的單一任務：查證、整理、校驗。結論由秘書核證據後才算數。</p></div>
+<div class="card"><h3>會議紀錄 Agent</h3><p>會議錄音、逐字稿與摘要，自動歸檔，讓討論變成可查的紀錄。</p></div>
+</div>
+
+<h2>部門分群</h2>
+<div class="grid">
+<div class="card"><h3>表達與知識</h3><p>部落格、內容展示面、知識庫、分享型圖解攻略。表達和賣東西分開。</p></div>
+<div class="card"><h3>商業與營收</h3><p>商業行銷、產品、獲客銷售。有產品才啟用，不先養部門。</p></div>
+<div class="card"><h3>生命維運</h3><p>飲食、睡眠、行程、財務等日常維運，穩定優先於產出。</p></div>
+<div class="card"><h3>系統與投資</h3><p>公司系統本身的迭代，與投資判斷的資料整理——判斷材料給人，最後決定在人。</p></div>
+</div>
+
+<h2>派工怎麼跑</h2>
+<div class="flow"><span class="step">一個專案一張單</span><span class="arrow">→</span><span class="step">分階段派工</span><span class="arrow">→</span><span class="step">員工交產物＋證據</span><span class="arrow">→</span><span class="step">秘書獨立驗收</span><span class="arrow">→</span><span class="step">通過才進下一階段</span><span class="arrow">→</span><span class="step">執行長驗收結案</span></div>
+<p>核心 loop：學習 → 實作 → 輸出 → 回饋 → 修正。完成的事寫成 SOP，讓新人或笨模型照著做一次到位；能全自動化的就拿掉模型，省日常開銷。</p>
+
+<h2>驗收與誠實規則</h2>
+<table>
+<tr><th>規則</th><th>做法</th></tr>
+<tr><td>派工不等於在跑</td><td>回報進度前實查實際執行狀態與產物；只有文字交接、沒有產物，就是停住，不是進行中。</td></tr>
+<tr><td>員工自述不等於事實</td><td>自述用引號引用，未驗證不包裝成事實；驗收看檔案、數據與可開啟的成果。</td></tr>
+<tr><td>卡住要分型</td><td>分清是權限唯讀、額度用完、還是執行者無工具能力，給替代方案，不統稱「卡住」。</td></tr>
+<tr><td>未知就標未知</td><td>假設標假設、模擬標模擬，不把試算講成實測。</td></tr>
+</table>
+
+<h2>權限邊界</h2>
+<div class="note">
+<p><strong>綠燈</strong>直接做，<strong>黃燈</strong>執行後驗收，<strong>紅燈</strong>執行長授權。員工不能自己擴權；不自動合併、部署、對外發布；私人紀錄不進任務封包與共用資料。工具自由度放寬（渲染、轉檔、媒體、公開查詢自由用），管的是內部檔案與邊界，不是工具本身。</p>
+</div>
+
+<h2>資料各管一件事</h2>
+<table>
+<tr><th>放哪</th><th>管什麼</th></tr>
+<tr><td>任務系統</td><td>任務進度與驗收的正本，一個專案一張單。</td></tr>
+<tr><td>知識庫</td><td>個人優先、治理與知識正本。</td></tr>
+<tr><td>共用檔案</td><td>大檔案、產物與文件，附索引。</td></tr>
+<tr><td>版本庫</td><td>程式與交接，用分支交接，不靠人轉貼。</td></tr>
+</table>
+<p>同一件事只留一個正本，其他地方是副本或索引，避免多處不同步。</p>
+
+
+<h2>部門各自管什麼</h2>
+<table>
+<tr><th>分群</th><th>底下部門</th><th>職責與邊界</th></tr>
+<tr><td>表達與知識</td><td>部落格、內容展示面、知識庫／靈感承接、分享型圖解攻略、表達部</td><td>把輸入轉成輸出：文章、圖卡、簡報。表達（單純分享）與商業行銷分開，框內各部門保留分工；表達部管執行長本人的聲音與簡報學習，不放行銷部。</td></tr>
+<tr><td>商業與營收</td><td>商業行銷、產品、獲客銷售</td><td>有產品才啟用，不先養部門。事業單位管對外專案，部門管能力與日常維運，兩者不混。</td></tr>
+<tr><td>生命維運</td><td>飲食、睡眠、行程、財務、健康</td><td>穩定優先於產出。日常事務自動化整理，決策材料給人，異常才浮現。</td></tr>
+<tr><td>系統與投資</td><td>公司系統迭代、投資資料整理</td><td>系統自己長大：日常對話沉澱成靈感，成熟變永久知識，再反過來迭代系統。投資只整理新聞與理由，判斷在人。</td></tr>
+</table>
+
+<h2>派工專案制細節</h2>
+<ul>
+<li><strong>一個專案一張單</strong>，分階段跑到執行長驗收才關閉，不是一件事一張碎單。</li>
+<li>每階段有執行額度（預設 5 次、上限 10 次），review 通過才進下一階段；最後階段或明確結案才算完成。</li>
+<li>執行長可直接派本機員工不受單據限制，秘書事後補記進專案單追進度，定期問要不要結案，結案資料上共用庫。</li>
+<li>員工交接走共用檔案與版本分支，秘書自己讀，不讓執行長轉貼報告。</li>
+<li>同範圍鎖：同一工作範圍同時只跑一個，避免互相覆蓋；被擋時錯誤訊息要說清誰持有、何時到期，並排隊自動重派。</li>
+<li>有截止期限的任務，派工當晚就實查執行狀態與產物，不等隔天、不憑「已派工」回報在跑。</li>
+</ul>
+
+<h2>工作單系統</h2>
+<p>每件派工都有一張工作單：唯一編號、日期、對象、狀態、產物位置、驗收標準、結案紀錄。機器可讀登錄表是正本，索引由它產生、不手改；檢查腳本自動抓缺欄位、重複編號、逾期、待驗收太久、未登錄檔案。流程：建單登錄 → 派工填任務編號 → 狀態變化更新、卡住標 blocked → 驗收填結案紀錄 → 滿 30 天封存。每週盤點清逾期與卡住太久的單。</p>
+
+<h2>驗收證據標準</h2>
+<table>
+<tr><th>標準</th><th>做法</th></tr>
+<tr><td>看產物不看自述</td><td>檔案、數據、可開啟連結、實際操作測試；員工自述用引號引用，未驗證不包裝成事實。</td></tr>
+<tr><td>公開交付先當讀者</td><td>發布前實際打開檢查：圖片載入、連結目標、手機版、亮暗模式、排序與標示，缺一不驗收。</td></tr>
+<tr><td>數字標來源</td><td>假設標假設、模擬標模擬條件、試算不講成實測；未知就寫未知，不補零不估計。</td></tr>
+<tr><td>回報格式</td><td>逐人列誰做了什麼（事實＋證據），最後秘書補自己的判斷，對自己說的話負責。</td></tr>
+</table>
+
+<h2>SOP 化與漸進式揭露</h2>
+<p>原則：奧卡姆剃刀、最少改動、最簡單方式，不過度工程。做完的事寫成 SOP，讓新人或笨模型照著做一次到位，SOP 要實跑測試驗證；能全自動化就拿掉模型，省日常開銷，公司以 SOP 為主。SOP 是定版做法，筆記是認知收藏，兩者分開：還在學的東西不寫死成 SOP。</p>
+<p>文件用漸進式揭露省成本：先讀索引、再讀摘要層、必要才讀全文；派工封包只帶需要的段落，不整包塞。狀態頁方向是前端動態讀雲端帳本自動更新，不靠 AI 每次手動改頁面燒用量，架構重大改變才叫 AI 調整。</p>
+
+<h2>模型路由分級</h2>
+<table>
+<tr><th>層級</th><th>用在哪</th></tr>
+<tr><td>最強模型</td><td>規劃、架構、最終審查</td></tr>
+<tr><td>中階模型</td><td>照計畫實作</td></tr>
+<tr><td>便宜模型</td><td>搜尋、整理等機械工作</td></tr>
+</table>
+<p>安全、權限、財務、對外發布不降級。失敗先修任務描述，兩次不行才升一級；每單記錄用了什麼模型，定期檢討分級。派工前確認模型、帳號與額度路由真的如預期，介面名稱不等於後端。免費模型只跑非機密。</p>
+
+<h2>實習生培訓制度</h2>
+<p>實習生 Agent是秘書底下的實習生，目標不是便宜勞力，而是培養到能獨立接任務、查證、派工、驗收、回報。六大能力：基礎辦公、公司內部系統、個人化理解、自主執行、管理其他 AI、自我學習。做法：接真實副任務不做假練習；做不到先分技術／權限問題與能力／模型問題；重複工作沉澱成腳本、排程、SOP；權限跟證據逐步長大；逐課驗收，沒驗證不宣稱可獨立。HR 先當秘書兼任功能（訓練日誌、課程、考核、權限升級、轉正擔保），實習生變多再獨立成部門。主任務現階段秘書守品質。</p>
+
+<h2>KPI 三層</h2>
+<div class="grid">
+<div class="card"><h3>生命維運穩定</h3><p>生活不中斷、不失衡，日常維運有沒有穩住。</p></div>
+<div class="card"><h3>輸入轉輸出</h3><p>學到的東西有沒有變成文章、產品、決策，而不是收藏負擔。</p></div>
+<div class="card"><h3>體驗存量</h3><p>玩樂、探索、情感的體驗有沒有累積，不用成就證明價值。</p></div>
+</div>
+<p>三層不合成總分，不用工作時間或精力投入當 KPI。反指標：未決策堆積、停滯項目、助理誤判。</p>
+
+<h2>治理原則</h2>
+<ul>
+<li>憲章最高，來意是讓生活維持良好維運；只有執行長能修憲，秘書只能提案。</li>
+<li>優先序：憲章 ＞ 生活脈絡 ＞ 路由設定 ＞ 各部門 SOP。簡單聊天不強制跑完整流程。</li>
+<li>價值判斷與最後決定永遠在人；AI 給材料、理由與選項，不替人決定。</li>
+<li>核心價值不變，工作習慣層可調；不同員工可有不同習慣，但不能改誠實標未知、證據驗收、權限邊界與執行長最終決定權。</li>
+<li>外部夥伴只分享架構與方法，不分享私人紀錄，不共同決策、不互相派工；唯讀訪客介面各自獨立、可撤銷。</li>
+</ul>
+
+<footer>通用版架構，歡迎直接套用 · 只含架構與方法，不含私人紀錄</footer>
+</main></body></html>
